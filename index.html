@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sahithiness – Postnatal, Strength Training and Beginner Yoga</title>
-<meta name="description" content="Home workouts for women with Sahithi: postnatal workouts, live strength training classes and a 90-day beginner yoga program.">
+<title>Sahithiness – Strength Training, Prenatal and Beginner Yoga</title>
+<meta name="description" content="Home workouts for women with Sahithi: live strength training and prenatal classes, and a 90-day beginner yoga program.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="images/hero.webp" fetchpriority="high">
-<meta property="og:title" content="Sahithiness – Postnatal, Strength Training and Beginner Yoga">
-<meta property="og:description" content="Home workouts for women with Sahithi: postnatal workouts, live strength training classes and a 90-day beginner yoga program.">
+<meta property="og:title" content="Sahithiness – Strength Training, Prenatal and Beginner Yoga">
+<meta property="og:description" content="Home workouts for women with Sahithi: live strength training and prenatal classes, and a 90-day beginner yoga program.">
 <meta property="og:image" content="https://sahithiness.in/images/hero.webp">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Sahithiness">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Sahithiness – Postnatal, Strength Training and Beginner Yoga">
-<meta name="twitter:description" content="Home workouts for women with Sahithi: postnatal workouts, live strength training classes and a 90-day beginner yoga program.">
+<meta name="twitter:title" content="Sahithiness – Strength Training, Prenatal and Beginner Yoga">
+<meta name="twitter:description" content="Home workouts for women with Sahithi: live strength training and prenatal classes, and a 90-day beginner yoga program.">
 <meta name="twitter:image" content="https://sahithiness.in/images/hero.webp">
 <meta name="theme-color" content="#4F6347">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap">
@@ -78,7 +78,7 @@ nav{display:flex;align-items:center;justify-content:space-between;gap:16px;paddi
 .hstats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:560px;margin-top:6px}
 .hstats div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 12px;display:flex;flex-direction:column;gap:2px}
 .hstats span{font-size:22px;line-height:1;margin-bottom:6px}.hstats b{font-size:17px}.hstats small{font-size:13px;color:var(--muted2);line-height:1.35}
-.hfor{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:560px}
+.hfor{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:560px}.hfor-item:last-child:nth-child(odd){grid-column:1/-1}
 .hfor-item{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 14px}
 .reqm{color:var(--err);font-weight:700}
 .pgroup{display:flex;flex-direction:column;gap:18px;max-width:1120px;margin:0 auto;width:100%}
@@ -86,6 +86,7 @@ nav{display:flex;align-items:center;justify-content:space-between;gap:16px;paddi
 .pgroup-head{display:flex;align-items:center;gap:12px}.pgroup-head h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(26px,3vw,32px);font-weight:700;line-height:1.1}
 .pgroup-head p{font-size:15px;color:var(--muted)}.pg-ic{font-size:22px;width:48px;height:48px;flex:0 0 48px;border-radius:999px;background:#fff;display:flex;align-items:center;justify-content:center;border:1px solid var(--line)}
 .pgrid{grid-template-columns:repeat(auto-fit,minmax(280px,360px));justify-content:center}
+.pgrid3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;max-width:1120px;margin:0 auto;width:100%}
 .wdays{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
 .wday{min-height:46px;border:1px solid var(--field);border-radius:12px;background:#fff;font:600 14px 'DM Sans',sans-serif;color:var(--ink);cursor:pointer;padding:0}
 .wday.sel{background:var(--sage);border-color:var(--sage);color:#fff}.wday[disabled]{opacity:.4;cursor:not-allowed}
@@ -297,22 +298,21 @@ fieldset.conds legend{font-size:14px;font-weight:600;padding:0 6px}
 <main>
 <section id="home" class="wrap hero">
   <div class="hero-text">
-    <div class="tags"><span class="tag tag-pink">🤱 Postnatal &amp; PCOS&nbsp;/&nbsp;PCOD</span><span class="tag tag-sage">🧘‍♀️ Beginner yoga</span><span class="tag" style="background:#FCE9C8;color:#7A4B12;display:inline-flex;align-items:center;gap:7px"><span class="live-dot" aria-hidden="true"></span>Live strength &amp; prenatal classes</span></div>
+    <div class="tags"><span class="tag" style="background:#FCE9C8;color:#7A4B12;display:inline-flex;align-items:center;gap:7px"><span class="live-dot" aria-hidden="true"></span>Live strength &amp; prenatal classes</span><span class="tag tag-sage">🧘‍♀️ Beginner yoga</span></div>
     <h1>Home workouts for women</h1>
-    <p>Live strength and prenatal classes on Zoom, plus recorded postnatal &amp; PCOS&nbsp;/&nbsp;PCOD workouts and a 90-day beginner yoga program with Sahithi.</p>
+    <p>Live strength and prenatal classes on Zoom, plus a 90-day beginner yoga program you can follow at home with Sahithi.</p>
     <div class="ctas">
       <a class="btn btn-sage" href="#programs">See programs</a>
     </div>
     <div class="hstats">
-      <div><span aria-hidden="true">🎥</span><b>3 videos</b><small>every week, with rest days</small></div>
+      <div><span aria-hidden="true">💻</span><b>Live on Zoom</b><small>with form correction</small></div>
       <div><span aria-hidden="true">📅</span><b>365 days</b><small>new classes all year</small></div>
       <div><span aria-hidden="true">🏠</span><b>At home</b><small>no gym needed</small></div>
     </div>
     <div class="hfor">
-      <div class="hfor-item"><span class="ic" style="background:var(--pink-bg)" aria-hidden="true">🤱</span><div><b>Postnatal &amp; PCOS&nbsp;/&nbsp;PCOD</b><small>Rebuild strength, support hormones</small></div></div>
-      <div class="hfor-item"><span class="ic" style="background:var(--sage-bg)" aria-hidden="true">🧘‍♀️</span><div><b>Beginner Yoga <span class="newpill">New</span></b><small>90 days, one-time ₹3,000</small></div></div>
       <div class="hfor-item"><span class="ic" style="background:#FCE9C8" aria-hidden="true">🏋️‍♀️</span><div><b>Strength Training · Live</b><small>Mon–Fri, 7–8 PM IST</small></div></div>
       <div class="hfor-item"><span class="ic" style="background:var(--pink-bg)" aria-hidden="true">🤰</span><div><b>Prenatal · Live <span class="newpill">New</span></b><small>3 live classes a week, 6–7 PM IST</small></div></div>
+      <div class="hfor-item"><span class="ic" style="background:var(--sage-bg)" aria-hidden="true">🧘‍♀️</span><div><b>Beginner Yoga <span class="newpill">New</span></b><small>90 days, one-time ₹3,000</small></div></div>
     </div>
   </div>
   <div class="hero-img">
@@ -325,16 +325,9 @@ fieldset.conds legend{font-size:14px;font-weight:600;padding:0 6px}
     <div class="head">
       <span class="eyebrow">Programs and pricing</span>
       <h2 class="h2">Choose your program</h2>
-      <p class="lead" style="max-width:640px">Join Sahithi live on Zoom, or follow recorded programs at your own pace.</p>
+      <p class="lead" style="max-width:640px">Join Sahithi live on Zoom, or follow the beginner yoga program at your own pace.</p>
     </div>
-    <div class="pgroup">
-      <div class="pgroup-head"><span class="pg-ic" aria-hidden="true"><span class="live-dot"></span></span><div><h3>Live classes</h3><p>Join Sahithi live on Zoom, with form correction and guidance.</p></div></div>
-      <div id="program-grid" class="grid g250 pgrid"></div>
-    </div>
-    <div class="pgroup">
-      <div class="pgroup-head"><span class="pg-ic" aria-hidden="true"><span class="rec-pop">🎥</span></span><div><h3>Recorded programs</h3><p>Practise at home, on your own schedule.</p></div></div>
-      <div id="rec-grid" class="grid g250 pgrid"></div>
-    </div>
+    <div id="program-grid" class="grid pgrid3"></div>
   </div>
 </section>
 
@@ -342,7 +335,7 @@ fieldset.conds legend{font-size:14px;font-weight:600;padding:0 6px}
 
 <footer>
   <div class="wrap foot">
-    <div style="display:flex;flex-direction:column;gap:4px"><span class="serif" style="font-size:26px;font-weight:700">Sahithiness</span><span style="font-size:13.5px;color:#BDB3A8">Postnatal, strength training and yoga</span></div>
+    <div style="display:flex;flex-direction:column;gap:4px"><span class="serif" style="font-size:26px;font-weight:700">Sahithiness</span><span style="font-size:13.5px;color:#BDB3A8">Strength training, prenatal and yoga</span></div>
     <div class="foot-links"><a href="/privacy.html">Privacy Policy</a><a href="/refund.html">Refund Policy</a><a href="/terms.html">Terms &amp; Conditions</a><a href="/delivery.html">Delivery Policy</a></div>
     <span style="font-size:13.5px;color:#BDB3A8">© 2026 Sahithiness. All rights reserved.</span>
   </div>
@@ -370,7 +363,7 @@ fieldset.conds legend{font-size:14px;font-weight:600;padding:0 6px}
 
   /* Programs shown on the page. Edit names, prices and text here. */
   var PACKAGES = [
-    { name: 'Postnatal & PCOS\u00a0/\u00a0PCOD Workouts', kind: 'postnatal', icon: '🤱', photo: 'images/pcos.webp', alt: 'Sahithi doing a bird-dog exercise at home', price: '₹2,784', duration: '/ month', desc: 'Rebuild your strength after childbirth and support your hormones, weight and energy with PCOS / PCOD.', points: ['3 recorded videos a week, with rest days', 'Choose your workout days', 'Core, back and full-body strength', 'Renew month to month'], badge: 'Recorded classes', cta: 'Join now' },
+    { name: 'Postnatal & PCOS\u00a0/\u00a0PCOD Workouts', kind: 'postnatal', hidden: true, icon: '🤱', photo: 'images/pcos.webp', alt: 'Sahithi doing a bird-dog exercise at home', price: '₹2,784', duration: '/ month', desc: 'Rebuild your strength after childbirth and support your hormones, weight and energy with PCOS / PCOD.', points: ['3 recorded videos a week, with rest days', 'Choose your workout days', 'Core, back and full-body strength', 'Renew month to month'], badge: 'Recorded classes', cta: 'Join now' },
     { name: 'Strength Training Classes', kind: 'momstrength', live: true, icon: '🏋️‍♀️', photo: 'images/strength-live.webp', price: '₹3,000', duration: '/ month', isNew: true, desc: 'Live online group classes with Sahithi, for moms at every stage of their fitness journey.', points: ['Bodyweight and light to moderate weights', 'Form correction and individual guidance', 'Live on Zoom, Mon–Fri, 7–8 PM IST', 'Modifications and recovery clearance as needed'], badge: 'New · Live group classes', cta: 'Join now' },
     { name: 'Prenatal Live Classes', kind: 'prenatal', live: true, icon: '🤰', photo: 'images/prenatal-live3.webp', alt: 'Sahithi doing a seated side stretch during pregnancy', price: '₹3,999', duration: '/ month', isNew: true, desc: 'Safe, guided workouts through your pregnancy, live with Sahithi on Zoom.', points: ['3 live classes a week, 6–7 PM IST', 'Plus 3 recorded classes a week, in case you miss a live class', 'Recorded classes monitored by our dietitian', 'Safe modifications for each trimester'], badge: 'New · Live group classes', cta: 'Join now' },
     { name: '90-Day Beginner Yoga', kind: 'yoga', icon: '🧘‍♀️', photo: 'images/yoga-stretch.webp', alt: 'Sahithi guiding a seated forward stretch', price: '₹3,000', duration: '/ 90 days', desc: 'New to yoga? Start gently with simple, guided classes you can follow at home.', points: ['90 days of beginner yoga classes', 'Step by step, at your own pace', 'Practise at home, anytime', 'One-time payment, no renewal'], badge: 'New · 90-day program', cta: 'Join now' }
@@ -446,10 +439,9 @@ fieldset.conds legend{font-size:14px;font-weight:600;padding:0 6px}
         '<div class="price"><b>' + esc(p.price) + '</b><span>' + esc(p.duration) + '</span></div>' +
         '<button type="button" class="btn btn-sage" data-enroll="' + i + '">' + esc(p.cta) + '</button></div></article>';
     };
-    var live = '', rec = '';
-    PACKAGES.forEach(function (p, i) { if (p.live) live += cardHtml(p, i); else rec += cardHtml(p, i); });
-    $('program-grid').innerHTML = live;
-    $('rec-grid').innerHTML = rec;
+    var html = '';
+    PACKAGES.forEach(function (p, i) { if (!p.hidden) html += cardHtml(p, i); });
+    $('program-grid').innerHTML = html;
   }
   document.addEventListener('click', function (e) {
     var vb = e.target.closest && e.target.closest('[data-video]');
