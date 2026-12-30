@@ -37,6 +37,8 @@ small{display:block;margin-top:14px;color:var(--muted);font-size:13px}
   } else {
     lines.push('', 'My name:', 'Preferred date and time:');
   }
+  var qs = new URLSearchParams(location.search), pid = qs.get('razorpay_payment_id') || qs.get('payment_id');
+  if (pid) lines.push('Payment ID: ' + pid);
   lines.push('', 'Please confirm my slot and share the Zoom link.');
   var url = 'https://wa.me/' + NUM + '?text=' + encodeURIComponent(lines.join('\n'));
   document.getElementById('wa').href = url;
